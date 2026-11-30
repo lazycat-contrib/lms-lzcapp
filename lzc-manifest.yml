@@ -10,8 +10,8 @@ application:
 services:
   lms:
     # epoupon/lms:3.71.0
-    # upstream: epoupon/lms:3.82.0
-    image: registry.lazycat.cloud/czyt/epoupon/lms:f23f95cb58ccf62f
+    # upstream: epoupon/lms:3.83.0
+    image: registry.lazycat.cloud/czyt/epoupon/lms:9ce645e841ab41f6
     user: 1000
     binds:
       - /lzcapp/documents/music:/music
